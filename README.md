@@ -14,3 +14,6 @@ This repository highlights my design work for the Nairobi DevOps Community, incl
 
 ## Purpose
 To showcase professional UI/UX design contributions that strengthen community identity and improve user experience.
+
+Prototype link: 
+https://www.figma.com/proto/bfjQYIxlaASXkyLYQXhVMh/NDC-Redesign--Copy-?node-id=5252-5806&t=xM5xUPaXGRooUDnI-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3222%3A526
